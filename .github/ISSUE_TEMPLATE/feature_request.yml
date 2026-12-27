@@ -1,0 +1,60 @@
+name: Feature request
+description: Suggest a change that fits the scope of this discrete Bayesian network tool.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion.
+
+        Please read the project scope in
+        [CONTRIBUTING.md](https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/CONTRIBUTING.md)
+        before filing. Out-of-scope requests (continuous networks, structure
+        learning, a GUI, and similar) are likely to be declined.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what is missing or awkward today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the CLI flag, config key, API, docs change, or other behaviour you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds you already tried, including a fork or a small wrapper script.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Config schema / validation
+        - Inference (scenarios, observations, inversion)
+        - Interventions, effects, or sensitivity
+        - CLI or output files
+        - Figures (`--plot`)
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: This request fits the discrete, config-driven scope of the project.
+          required: true
+        - label: I agree to follow this project's Code of Conduct.
+          required: true

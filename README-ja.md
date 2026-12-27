@@ -23,6 +23,10 @@
 
 > 設定に書く確率は利用者の仮定です。結果は仮定の帰結であり、仮定そのものの正しさは保証しません。
 
+## 対象範囲
+
+本プロジェクトは、離散で設定ファイル駆動のベイジアンネットワークに範囲を絞っています。検証、シナリオ比較、ベイズ更新、要因の逆算、do 介入、因果効果、感度分析、スナップショット、任意の図の出力が対象です。連続変数のネットワーク、データからの構造学習や確率推定、グラフィカルエディタは対象外です。方針の全体と変更の提案方法は [CONTRIBUTING.md](CONTRIBUTING.md) を参照してください。
+
 ## インストール
 
 Python 3.8 以上。PyPI から入れます。
@@ -434,3 +438,14 @@ docs/images/    README の図（docs/make_images.py で再生成）
 MIT License。詳しくは [LICENSE](LICENSE) を参照してください。
 
 変更履歴は [CHANGELOG.md](CHANGELOG.md) にあります。
+
+## 貢献・コミュニティ・セキュリティ・サポート
+
+- 貢献: [CONTRIBUTING.md](CONTRIBUTING.md)（開発環境、テスト、ドキュメント検査、プルリクエスト）
+- コミュニティ: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- セキュリティ: [SECURITY.md](SECURITY.md)（脆弱性は公開 Issue ではなく非公開で報告してください）
+- サポート: [SUPPORT.md](SUPPORT.md)（質問、バグ、機能要望、ドキュメント）
+
+詳細なマニュアル: [English](https://salmonsnare.github.io/fxtensor-bayesnet/) · [日本語](https://salmonsnare.github.io/fxtensor-bayesnet/ja/)。
+
+コミュニティ向け文書（CONTRIBUTING、CODE_OF_CONDUCT、SECURITY、SUPPORT）は英語です。

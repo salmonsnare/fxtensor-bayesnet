@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation (English)
+    url: https://salmonsnare.github.io/fxtensor-bayesnet/
+    about: Installation, config reference, CLI, and API docs.
+  - name: Documentation (Japanese)
+    url: https://salmonsnare.github.io/fxtensor-bayesnet/ja/
+    about: インストール、設定、CLI、API のドキュメント。
+  - name: Support guide
+    url: https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/SUPPORT.md
+    about: Where to ask questions, report bugs, and find the manuals.
+  - name: Security policy
+    url: https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/SECURITY.md
+    about: Report a vulnerability privately. Do not open a public issue.
