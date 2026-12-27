@@ -23,6 +23,10 @@ How it works:
 
 > The probabilities in a config are the user's assumptions. The results are consequences of those assumptions; the tool does not validate the assumptions themselves.
 
+## Scope
+
+The project stays focused on discrete, config-driven Bayesian networks: validation, scenario comparison, Bayesian updating, root-cause inference, do-interventions, causal effects, sensitivity, snapshots, and optional figures. Continuous networks, learning structure or probabilities from data, and a graphical editor are out of scope. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full vision and how to propose a change.
+
 ## Installation
 
 Python 3.8 or later. Install from PyPI:
@@ -436,3 +440,12 @@ docs/images/    README figures (regenerate with docs/make_images.py)
 MIT License. See [LICENSE](https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/LICENSE).
 
 See [CHANGELOG.md](https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/CHANGELOG.md) for the release history.
+
+## Contributing, community, security, and support
+
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md) (setup, tests, docs checks, pull requests)
+- Community: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- Security: [SECURITY.md](SECURITY.md) (please report vulnerabilities privately)
+- Support: [SUPPORT.md](SUPPORT.md) (questions, bugs, feature requests, documentation)
+
+Full manuals: [English](https://salmonsnare.github.io/fxtensor-bayesnet/) · [日本語](https://salmonsnare.github.io/fxtensor-bayesnet/ja/).

@@ -1,0 +1,91 @@
+name: Bug report
+description: Report incorrect results, a crash, or a CLI / API problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        Please search existing issues first. For usage questions, see
+        [SUPPORT.md](https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/SUPPORT.md).
+        Do **not** use this form for security vulnerabilities; follow
+        [SECURITY.md](https://github.com/salmonsnare/fxtensor-bayesnet/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      description: Output of `fxtensor-bayesnet --version`, or the version installed from PyPI.
+      placeholder: "0.11.4"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install fxtensor-bayesnet?
+      options:
+        - pip install fxtensor-bayesnet
+        - pip install "fxtensor-bayesnet[plot]"
+        - Editable install from a git clone
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Ubuntu 24.04 / macOS 15 / Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Minimal command, Python snippet, or config that shows the problem. Configs can be pasted here or attached.
+      render: shell
+      placeholder: |
+        fxtensor-bayesnet --config config.json --check
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include the full traceback or CLI output if there is one.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Optional. Related issues, a workaround, or whether `--plot` / `--json-keys en` is involved.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I am using a supported version (latest 0.11.x) or I noted otherwise above.
+          required: true
+        - label: This is not a security vulnerability (those go through SECURITY.md).
+          required: true
+        - label: I agree to follow this project's Code of Conduct.
+          required: true
